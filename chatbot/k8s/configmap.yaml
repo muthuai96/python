@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: default
+data:
+  environment: "production"
+  log-level: "INFO"
+  db-name: "chatbot_db"
+  db-host: "postgres-service"
+  db-port: "5432"
+  redis-url: "redis://redis-service:6379"
+  webhook-url: "https://yourdomain.com/webhook"
